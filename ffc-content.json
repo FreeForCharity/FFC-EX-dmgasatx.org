@@ -1,0 +1,35 @@
+{
+  "domain": "dmgasatx.org",
+  "charityName": "Dominion Mens Golf Association",
+  "websiteSituation": "",
+  "currentWebsiteUrl": "",
+  "domainRegistrar": "",
+  "requesterGitHubUsername": "dmgasatx",
+  "technicalPocGitHubUsername": "dmgasatx",
+  "cloudflareZoneControlled": false,
+  "footer": {
+    "email": "dmga.satx@gmail.com",
+    "phone": "(726) 336-7069",
+    "address": "San Antonio, TX",
+    "ein": "86-3895452",
+    "irsStatus": "",
+    "guideStarProfileUrl": "",
+    "guideStarDirectProfileUrl": "",
+    "socialLinks": [
+      "facebook: https://www.facebook.com/share/1ctMDqhbgQ/",
+      "linkedin: https://www.linkedin.com/company/dominion-men%E2%80%99s-golf-association/"
+    ],
+    "mission": "Community Betterment, through projects, funded by sports and recreation activities.",
+    "donationUrl": "https://www.zeffy.com/en-US/donation-form/donate-to-change-lives-31918",
+    "volunteerUrl": "https://www.idealist.org/en/nonprofit/a405042fcd9b4a6fabe68ac744cf33d2-dominion-mens-golf-association-san-antonio"
+  },
+  "leadership": [
+    "Ben Cevey | Board President",
+    "Chris Monroe | Board Secretary",
+    "Elliott Coelho | Board Treasurer",
+    "Glenn Strother | Vice President"
+  ],
+  "generatedUtc": "2026-12-19T11:28:04.1959210Z",
+  "pendingFields": ["guidestar"],
+  "pendingRendered": true
+}
